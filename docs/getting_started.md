@@ -30,7 +30,7 @@ The Python package is on PyPI:
 pip install aind-behavior-services
 ```
 
-To *run* experiments (not just author schemas) you also need the Windows-side tooling — the Bonsai runtime, `dotnet` with `Bonsai.Sgen`, `Harp.Toolkit`, and device drivers. See the [requirements](articles/requirements.md) article and the `Prerequisites` / `Deployment` sections of the project `README` (an experiment repo typically bootstraps everything with `scripts/deploy.ps1`, which provisions a `uv`-managed Python environment and a fully version-pinned Bonsai runtime).
+To *run* experiments (not just author schemas) you also need the Windows-side tooling — the Bonsai runtime, `dotnet` with `Bonsai.Sgen`, `Harp.Toolkit`, and device drivers. See the [requirements](articles/requirements.md) article for prerequisites and deployment (an experiment repo typically bootstraps everything with `scripts/deploy.ps1`, which provisions a `uv`-managed Python environment and a fully version-pinned Bonsai runtime).
 
 
 ## Step 1 — Author the rig and task

@@ -52,3 +52,7 @@ These should only need to be installed once on a fresh new system, and are not r
   - [Spinnaker SDK 1.29.0.5](https://www.teledynevisionsolutions.com/support/support-center/software-firmware-downloads/iis/spinnaker-sdk-download/spinnaker-sdk--download-files/#anchor6) (device drivers for FLIR cameras)
 
     - On FLIR website: `Download > archive > 1.29.0.5 > SpinnakerSDK_FULL_1.29.0.5_x64.exe`
+
+## Deployment
+
+Once the requirements above are installed, run `uv sync` from the root of the repository to create the Python environment. Experiment repositories that build on this package typically provide their own `scripts/deploy.ps1` to bootstrap the full environment (a `uv`-managed Python environment and a version-pinned Bonsai runtime).

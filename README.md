@@ -32,25 +32,7 @@ The python package can be installed from pypi using the following command:
 pip install aind-behavior-services
 ```
 
-However, to use all the tasks and hardware that this package supports, you should over over the [prerequisites](#prerequisites) and [deployment](#deployment) sections.
-
-## Prerequisites
-
-These should only need to be installed once on a fresh new system, and are not required if simply refreshing the install or deploying to a new folder.
-
-- Windows 10 or 11
-- Run `./scripts/install_dependencies.ps1` to automatically install dependencies
-- The following dependencies should be manually installed:
-  - [Spinnaker SDK 1.29.0.5](https://www.flir.co.uk/support/products/spinnaker-sdk/#Downloads) (device drivers for FLIR cameras)
-
-    - On FLIR website: `Download > archive > 1.29.0.5 > SpinnakerSDK_FULL_1.29.0.5_x64.exe`
-
----
-
-## Deployment
-
-Install the [prerequisites](#prerequisites) mentioned below.
-From the root of the repository, run `./scripts/deploy.ps1` to bootstrap both python and bonsai environments.
+To use all the tasks and hardware that this package supports, see the [prerequisites and deployment](https://allenneuraldynamics.github.io/Aind.Behavior.Services/articles/requirements.html) documentation.
 
 ---
 
